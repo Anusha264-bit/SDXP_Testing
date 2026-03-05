@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "__RequestVerificationToken",
+      "value": "CNZOBhWeXT5pqT8-C0LZNUdq58SgZzX53-pb3ZN3lPZ6th6pXrSGvPCwjW_BbtrVgt0Myr-dtiXXes-Yi4WNsMakUyxFaoM9zdaCVUpKPM01",
+      "domain": "192.168.152.55",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ASP.NET_SessionId",
+      "value": "tg32wftjjguyhblv3ftjvh4s",
+      "domain": "192.168.152.55",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "UserName",
+      "value": "balloki_ipp_op@cppapk.onmicrosoft.com",
+      "domain": "192.168.152.55",
+      "path": "/",
+      "expires": 1805280892.706297,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
